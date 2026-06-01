@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Portfolio officiel de Lan Mask, écrivain et romancier. Découvrez ses romans, son univers littéraire, ses actualités et prenez contact.">
+    <meta name="theme-color" content="#0a0a0c">
+    <title>Lan Mask | Écrivain & Romancier — Univers Noir & Or</title>
+    <!-- Google Fonts + Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0c;
+            color: #e6e6e9;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* ----- HEADER / NAV (noir profond, touches or) ----- */
+        .site-header {
+            background: rgba(5, 5, 8, 0.92);
+            backdrop-filter: blur(14px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+            border-bottom: 1px solid #2a241c;
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            padding: 1rem 0;
+        }
+
+        .logo h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            background: linear-gradient(135deg, #f9e0a0, #d4af37);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+        .logo p {
+            font-size: 0.8rem;
+            color: #b99e6b;
+            letter-spacing: 1.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 500;
+            color: #e0cfb5;
+            transition: 0.3s;
+            font-size: 1rem;
+            border-bottom: 2px solid transparent;
+            padding-bottom: 4px;
+        }
+        .nav-links a:hover {
+            color: #e6b422;
+            border-bottom-color: #d4af37;
+        }
+
+        /* sections générales */
+        section {
+            padding: 5rem 0;
+        }
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 2.5rem;
+            position: relative;
+            display: inline-block;
+            color: #f3e5c9;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 70px;
+            height: 3px;
+            background: linear-gradient(90deg, #d4af37, #b8860b);
+            border-radius: 4px;
+        }
+        .bg-soft {
+            background-color: #0f0f13;
+            border-top: 1px solid #22201c;
+            border-bottom: 1px solid #22201c;
+        }
+
+        /* ----- HERO ----- */
+        .hero {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 3rem;
+        }
+        .hero-content {
+            flex: 1 1 50%;
+        }
+        .hero-content .badge {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            background: #1f1b16;
+            border: 1px solid #d4af37;
+            display: inline-block;
+            padding: 0.3rem 0.8rem;
+            border-radius: 40px;
+            color: #e6b422;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            backdrop-filter: blur(2px);
+        }
+        .hero-content h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            color: #faf3e0;
+        }
+        .hero-content p {
+            font-size: 1.2rem;
+            color: #cbc2b0;
+            margin-bottom: 2rem;
+        }
+        .btn-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        .btn-primary, .btn-outline {
+            display: inline-block;
+            padding: 0.9rem 2rem;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+        }
+        .btn-primary {
+            background: linear-gradient(105deg, #d4af37, #b47c2e);
+            color: #0a0a0c;
+            box-shadow: 0 8px 18px rgba(212, 175, 55, 0.25);
+            border: none;
+        }
+        .btn-primary:hover {
+            background: linear-gradient(105deg, #e7c24a, #c9922e);
+            transform: translateY(-3px);
+            box-shadow: 0 12px 24px rgba(212, 175, 55, 0.4);
+            color: #000000;
+        }
+        .btn-outline {
+            border: 2px solid #d4af37;
+            color: #e6b422;
+            background: transparent;
+        }
+        .btn-outline:hover {
+            background: #d4af3710;
+            border-color: #f3cd5e;
+            color: #f5d67b;
+            transform: translateY(-2px);
+        }
+        .hero-avatar {
+            flex: 1 1 35%;
+            text-align: center;
+        }
+        .avatar-circle {
+            background: radial-gradient(circle at 30% 20%, #23201c, #0b0a0e);
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+            box-shadow: 0 25px 35px -10px rgba(0,0,0,0.6), 0 0 0 4px #2f281e, 0 0 0 8px rgba(212,175,55,0.2);
+            border: 1px solid #d4af37;
+        }
+        .avatar-circle i {
+            font-size: 7rem;
+            color: #d4af37;
+            filter: drop-shadow(0 4px 6px #00000050);
+        }
+
+        /* ----- ABOUT (stats, signature) ----- */
+        .about-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 3rem;
+            align-items: center;
+        }
+        .about-text {
+            flex: 2;
+        }
+        .about-text p {
+            margin-bottom: 1.2rem;
+            font-size: 1.1rem;
+            color: #ddd2c2;
+        }
+        .signature {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            margin-top: 1rem;
+            font-size: 1.2rem;
+            color: #e6b422;
+        }
+        .about-stats {
+            flex: 1;
+            background: #111115;
+            padding: 2rem;
+            border-radius: 32px;
+            text-align: center;
+            box-shadow: 0 15px 30px -10px rgba(0,0,0,0.5);
+            border: 1px solid #2a241e;
+        }
+        .stat-number {
+            font-size: 2.8rem;
+            font-weight: 800;
+            color: #e6b422;
+            font-family: 'Playfair Display', serif;
+        }
+        .about-stats i.fa-award {
+            color: #e6b422;
+        }
+
+        /* ----- BOOKS CARDS (noir & or) ----- */
+        .books-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+            gap: 2rem;
+            margin-top: 1rem;
+        }
+        .book-card {
+            background: #111114;
+            border-radius: 28px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 15px 25px -10px rgba(0, 0, 0, 0.5);
+            border: 1px solid #2a241c;
+        }
+        .book-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 30px 40px -12px rgba(0, 0, 0, 0.7);
+            border-color: #d4af37;
+        }
+        .book-cover {
+            background: radial-gradient(ellipse at top, #26221c, #0d0b09);
+            height: 260px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            color: #e6b422;
+            transition: 0.2s;
+            border-bottom: 1px solid #2f291f;
+        }
+        .book-cover i {
+            font-size: 4rem;
+            opacity: 0.9;
+            color: #d4af37;
+        }
+        .book-cover span {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            background: rgba(0,0,0,0.6);
+            backdrop-filter: blur(2px);
+            padding: 0.2rem 1rem;
+            border-radius: 60px;
+            color: #eac87a;
+            border: 0.5px solid #b98f42;
+        }
+        .book-info {
+            padding: 1.5rem;
+        }
+        .book-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 0.3rem;
+            color: #f1e2c6;
+        }
+        .book-year {
+            font-size: 0.8rem;
+            color: #e6b422;
+            font-weight: 500;
+            margin-bottom: 0.8rem;
+            display: inline-block;
+            background: #1e1914;
+            padding: 0.2rem 0.7rem;
+            border-radius: 30px;
+        }
+        .book-desc {
+            font-size: 0.9rem;
+            color: #bcae96;
+            margin: 0.8rem 0 1rem;
+            line-height: 1.4;
+        }
+        .book-link {
+            text-decoration: none;
+            font-weight: 600;
+            color: #e6b422;
+            font-size: 0.9rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .book-link i {
+            transition: transform 0.2s;
+        }
+        .book-link:hover i {
+            transform: translateX(4px);
+        }
+        .badge-new {
+            background-color: #d4af37;
+            color: #0a0a0c;
+            padding: 0.2rem 0.7rem;
+            border-radius: 40px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            margin-left: 0.6rem;
+            vertical-align: middle;
+        }
+
+        /* ----- TESTIMONIALS ----- */
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+            gap: 2rem;
+        }
+        .testimonial-card {
+            background: #111115;
+            padding: 2rem;
+            border-radius: 32px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+            border: 1px solid #2a241c;
+            transition: 0.2s;
+        }
+        .testimonial-card:hover {
+            border-color: #d4af37;
+        }
+        .testimonial-card i.fa-quote-left {
+            color: #d4af37;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            opacity: 0.8;
+        }
+        .testimonial-text {
+            font-style: italic;
+            color: #e0d3c0;
+            margin-bottom: 1rem;
+        }
+        .testimonial-author {
+            font-weight: 700;
+            color: #e6b422;
+        }
+
+        /* ----- CONTACT & FORM (noir profond, touches d'or) ----- */
+        .contact-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 3rem;
+        }
+        .contact-form {
+            flex: 2;
+        }
+        .contact-info {
+            flex: 1.2;
+            background: #111115;
+            border-radius: 32px;
+            padding: 2rem;
+            box-shadow: 0 10px 22px rgba(0,0,0,0.4);
+            border: 1px solid #2e2820;
+        }
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 1rem;
+            border-radius: 24px;
+            border: 1px solid #352e26;
+            background: #1c1a16;
+            font-family: 'Inter', sans-serif;
+            transition: 0.2s;
+            color: #f2e8db;
+        }
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #d4af37;
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.25);
+            background: #22201c;
+        }
+        .btn-submit {
+            background: #d4af37;
+            color: #0a0a0c;
+            border: none;
+            padding: 0.9rem 2rem;
+            border-radius: 40px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+            font-size: 1rem;
+        }
+        .btn-submit:hover {
+            background: #f0c45a;
+            transform: scale(0.98);
+            box-shadow: 0 4px 12px rgba(212,175,55,0.3);
+        }
+        .social-links {
+            margin-top: 1.5rem;
+            display: flex;
+            gap: 1.2rem;
+        }
+        .social-links a {
+            background: #1f1c18;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: #d4af37;
+            font-size: 1.4rem;
+            transition: 0.2s;
+            border: 1px solid #3a3228;
+        }
+        .social-links a:hover {
+            background: #d4af37;
+            color: #0a0a0c;
+            transform: translateY(-3px);
+            border-color: #d4af37;
+        }
+        .contact-info h3 {
+            font-family: 'Playfair Display';
+            color: #f2e0bc;
+        }
+        .contact-info hr {
+            border-color: #2e2820;
+        }
+
+        footer {
+            background: #050507;
+            color: #aa9a80;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+            border-top: 1px solid #25201a;
+        }
+        footer i, footer p {
+            color: #c7af7a;
+        }
+
+        /* responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1.5rem;
+            }
+            .hero-content h2 {
+                font-size: 2.5rem;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+            .header-inner {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            .nav-links {
+                justify-content: center;
+                gap: 1.2rem;
+            }
+            .hero-avatar .avatar-circle {
+                width: 200px;
+                height: 200px;
+            }
+            .avatar-circle i {
+                font-size: 5rem;
+            }
+        }
+        @media (max-width: 480px) {
+            .btn-group {
+                flex-direction: column;
+                width: 100%;
+            }
+            .btn-primary, .btn-outline {
+                text-align: center;
+            }
+        }
+
+        /* petits embellissements or */
+        a, .book-link, .btn-outline {
+            transition: all 0.2s ease;
+        }
+        ::selection {
+            background: #d4af37;
+            color: #0a0a0c;
+        }
+        .stat-number + p {
+            color: #cfbea0;
+            font-weight: 500;
+        }
+        .about-stats div:last-child {
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #e9dbbd;
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="logo">
+                <h1>Lan Mask</h1>
+                <p>Écrivain & Romancier — Univers d’ébène & d’or</p>
+            </div>
+            <nav class="nav-links">
+                <a href="#accueil">Accueil</a>
+                <a href="#livres">Livres</a>
+                <a href="#a-propos">Biographie</a>
+                <a href="#temoignages">Témoignages</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero section / Accueil -->
+        <section id="accueil">
+            <div class="container hero">
+                <div class="hero-content">
+                    <div class="badge"><i class="fas fa-feather-alt"></i> Plume d'or & Sensibilités</div>
+                    <h2>Là où les mots deviennent des mondes</h2>
+                    <p>Bienvenue dans l'univers noir et or de Lan Mask, auteur de romans empreints d'émotions, de mystère et de poésie. Lauréat du Prix des Lecteurs 2024, ses livres traversent les frontières et touchent l’âme.</p>
+                    <div class="btn-group">
+                        <a href="#livres" class="btn-primary">Découvrir mes romans <i class="fas fa-arrow-right"></i></a>
+                        <a href="#contact" class="btn-outline">Écrire à l'auteur</a>
+                    </div>
+                </div>
+                <div class="hero-avatar">
+                    <div class="avatar-circle">
+                        <i class="fas fa-user-pen"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Biographie section -->
+        <section id="a-propos" class="bg-soft">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h2 class="section-title">Un chemin de lettres</h2>
+                        <p>Né entre les pages de romans classiques et les brumes de la Loire, Lan Mask a très tôt nourri une passion inaltérable pour l'écriture. Après des études en littérature moderne et un passage par les ateliers d'écriture de la Sorbonne, il publie son premier roman « Les Heures silencieuses » en 2020, salué par la critique.</p>
+                        <p>Ses récits, souvent qualifiés de « romans d'atmosphère », explorent la complexité des liens humains, les souvenirs enfouis et la beauté des résiliences. Traduit en huit langues, Lan Mask partage son temps entre l’écriture, les rencontres littéraires et les ateliers créatifs.</p>
+                        <div class="signature">— Écrire, c’est habiter mille vies —</div>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-number">+120 000</div>
+                        <p>lecteurs conquis</p>
+                        <div class="stat-number">8</div>
+                        <p>langues traduites</p>
+                        <div class="stat-number">5</div>
+                        <p>romans publiés</p>
+                        <div><i class="fas fa-award"></i> Prix des Lecteurs 2024</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Livres / Romans -->
+        <section id="livres">
+            <div class="container">
+                <h2 class="section-title">Bibliographie</h2>
+                <p style="margin-bottom: 2rem; font-size: 1.05rem; color: #cfc3ae;">Dernier roman en librairie — <strong style="color: #e6b422;">Un parfum d'absinthe</strong> (2025)</p>
+                <div class="books-grid">
+                    <!-- Livre 1 - Nouveau -->
+                    <div class="book-card">
+                        <div class="book-cover" style="background: radial-gradient(circle at 10% 20%, #2c241c, #0b0907);">
+                            <i class="fas fa-feather-alt fa-3x"></i>
+                            <span>✨ Nouveau roman</span>
+                        </div>
+                        <div class="book-info">
+                            <div class="book-title">Un parfum d'absinthe <span class="badge-new">2025</span></div>
+                            <div class="book-year">Paru en mars 2025</div>
+                            <div class="book-desc">Un voyage envoûtant entre Provence et mémoire familiale, où une jeune femme hérite d’un carnet de secrets oubliés. Entre amour et rédemption.</div>
+                            <a href="#" class="book-link">En savoir plus <i class="fas fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- Livre 2 -->
+                    <div class="book-card">
+                        <div class="book-cover" style="background: radial-gradient(circle at 70% 10%, #241f19, #090807);">
+                            <i class="fas fa-water fa-3x"></i>
+                            <span>Best-seller</span>
+                        </div>
+                        <div class="book-info">
+                            <div class="book-title">Les Rivages oubliés</div>
+                            <div class="book-year">2024 · Grand Prix des Lecteurs</div>
+                            <div class="book-desc">Sur les côtes bretonnes, un phare, des lettres anonymes et une histoire d'amour qui défie les tempêtes. Un drame humain magistral.</div>
+                            <a href="#" class="book-link">Lire un extrait <i class="fas fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- Livre 3 -->
+                    <div class="book-card">
+                        <div class="book-cover" style="background: radial-gradient(circle at 30% 80%, #221d17, #0c0a08);">
+                            <i class="fas fa-ghost fa-3x"></i>
+                            <span>Roman d'atmosphère</span>
+                        </div>
+                        <div class="book-info">
+                            <div class="book-title">La Chambre d'échos</div>
+                            <div class="book-year">2022 · Sélection Prix Renaudot</div>
+                            <div class="book-desc">Un thriller psychologique envoûtant dans les dédales d’un manoir normand. Passé et présent s’entrechoquent.</div>
+                            <a href="#" class="book-link">Détails <i class="fas fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- Livre 4 -->
+                    <div class="book-card">
+                        <div class="book-cover" style="background: radial-gradient(circle at 50% 50%, #262017, #0a0806);">
+                            <i class="fas fa-hourglass-half fa-3x"></i>
+                            <span>Coup de cœur</span>
+                        </div>
+                        <div class="book-info">
+                            <div class="book-title">Les Heures silencieuses</div>
+                            <div class="book-year">2020 · Premier roman</div>
+                            <div class="book-desc">L’histoire bouleversante d’un libraire et d’une pianiste que tout sépare. Hommage au temps qui guérit.</div>
+                            <a href="#" class="book-link">En savoir plus <i class="fas fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Témoignages & Presse -->
+        <section id="temoignages" class="bg-soft">
+            <div class="container">
+                <h2 class="section-title">Ils parlent de ses livres</h2>
+                <div class="testimonial-grid">
+                    <div class="testimonial-card">
+                        <i class="fas fa-quote-left"></i>
+                        <p class="testimonial-text">« Une écriture ciselée, puissante et profondément juste. Lan Mask possède l’art de rendre l’ordinaire extraordinaire. »</p>
+                        <p class="testimonial-author">— Le Monde des Livres</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <i class="fas fa-quote-left"></i>
+                        <p class="testimonial-text">« Les Rivages oubliés est une claque émotionnelle. Un auteur à suivre absolument, les dialogues vibrent de sincérité. »</p>
+                        <p class="testimonial-author">— Librairie Page et Plume</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <i class="fas fa-quote-left"></i>
+                        <p class="testimonial-text">« Entre Maupassant et Modiano, Lan Mask crée son propre univers, tour à tour mélancolique et lumineux. Coup de cœur. »</p>
+                        <p class="testimonial-author">— Télérama / lectrice passionnée</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Social -->
+        <section id="contact">
+            <div class="container">
+                <h2 class="section-title">Un mot, une rencontre</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <input type="text" placeholder="Votre nom *" required id="nameInput">
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Adresse email *" required id="emailInput">
+                            </div>
+                            <div class="form-group">
+                                <textarea rows="4" placeholder="Votre message... (partage, question ou simple mot) *" required id="messageInput"></textarea>
+                            </div>
+                            <button type="submit" class="btn-submit"><i class="far fa-paper-plane"></i> Envoyer le message</button>
+                        </form>
+                        <p style="font-size: 0.8rem; margin-top: 1.2rem; color:#c0aa83;">* L'auteur vous répondra personnellement.</p>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-envelope" style="font-size: 2rem; color:#e6b422; margin-bottom: 1rem; display: inline-block;"></i>
+                        <h3 style="font-family: 'Playfair Display';">Correspondance</h3>
+                        <p style="margin: 1rem 0;">Pour toute demande littéraire, presse ou invitation : <strong>contact@lanmask.fr</strong></p>
+                        <hr style="margin: 1.5rem 0; border-color: #2e2820;">
+                        <div class="social-links">
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="Goodreads"><i class="fab fa-goodreads-g"></i></a>
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        </div>
+                        <p style="margin-top: 1.5rem;"><i class="fas fa-map-pin"></i> Rencontres littéraires : suivre l'agenda sur Instagram</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Lan Mask — Tous droits réservés. Plumes et romans — Édition Noir & Or</p>
+            <p style="margin-top: 0.6rem; font-size: 0.8rem;"><i class="fas fa-book-open"></i> « Les histoires nous gardent vivants. »</p>
+        </div>
+    </footer>
+
+    <script>
+        // navigation smooth
+        document.querySelectorAll('.nav-links a, .btn-primary, .btn-outline').forEach(anchor => {
+            if(anchor.getAttribute('href') && anchor.getAttribute('href').startsWith('#')) {
+                anchor.addEventListener('click', function(e) {
+                    const targetId = this.getAttribute('href');
+                    if(targetId === '#') return;
+                    const targetElement = document.querySelector(targetId);
+                    if(targetElement) {
+                        e.preventDefault();
+                        targetElement.scrollIntoView({ behavior: 'smooth' });
+                    }
+                });
+            }
+        });
+
+        // formulaire de contact
+        const contactForm = document.getElementById('contactForm');
+        if(contactForm) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const nom = document.getElementById('nameInput').value.trim();
+                const email = document.getElementById('emailInput').value.trim();
+                const message = document.getElementById('messageInput').value.trim();
+                if(nom && email && message) {
+                    alert(`✨ Merci ${nom} ! Votre message a bien été envoyé à Lan Mask.\n\nJe vous répondrai dans les meilleurs délais. À très vite dans l’univers des mots, sous les reflets d'or.`);
+                    contactForm.reset();
+                } else {
+                    alert('Veuillez remplir tous les champs s\'il vous plaît.');
+                }
+            });
+        }
+
+        // animation douce au chargement
+        window.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.book-card, .testimonial-card');
+            cards.forEach((card, idx) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(15px)';
+                setTimeout(() => {
+                    card.style.transition = 'opacity 0.5s ease, transform 0.4s ease';
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, idx * 70);
+            });
+        });
+    </script>
+</body>
+</html>

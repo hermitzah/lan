@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Site en construction | Lan Mask</title>
+    <meta name="description" content="Le site officiel de Lan Mask, écrivain, est actuellement en construction. Revenez bientôt pour découvrir son univers littéraire noir & or.">
+    <meta name="theme-color" content="#0a0a0c">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0a0a0c;
+            color: #e6e6e9;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .icon-wrapper {
+            margin-bottom: 2rem;
+        }
+
+        .icon-wrapper i {
+            font-size: 5rem;
+            color: #d4af37;
+            filter: drop-shadow(0 0 12px rgba(212, 175, 55, 0.4));
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #f9e0a0, #d4af37);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #b99e6b;
+            letter-spacing: 2px;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+            font-weight: 500;
+        }
+
+        .message {
+            font-size: 1.1rem;
+            color: #cfc3ae;
+            margin-bottom: 2rem;
+            line-height: 1.5;
+        }
+
+        .construction-bar {
+            background: #111115;
+            border-radius: 60px;
+            padding: 0.3rem;
+            border: 1px solid #2a241c;
+            margin: 2rem 0;
+            max-width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .progress {
+            background: linear-gradient(90deg, #d4af37, #b47c2e);
+            width: 65%;
+            height: 10px;
+            border-radius: 60px;
+            animation: pulse 1.8s infinite ease;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 0.7; width: 60%; }
+            50% { opacity: 1; width: 70%; }
+            100% { opacity: 0.7; width: 60%; }
+        }
+
+        .info {
+            background: #111115;
+            padding: 1.2rem;
+            border-radius: 32px;
+            border-left: 4px solid #d4af37;
+            margin: 2rem 0;
+            font-size: 0.95rem;
+            text-align: left;
+        }
+
+        .info i {
+            color: #d4af37;
+            margin-right: 10px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: transparent;
+            border: 2px solid #d4af37;
+            color: #e6b422;
+            padding: 0.8rem 2rem;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin-top: 1rem;
+        }
+
+        .btn:hover {
+            background: #d4af37;
+            color: #0a0a0c;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .social-links a {
+            background: #1f1c18;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: #d4af37;
+            font-size: 1.3rem;
+            transition: 0.2s;
+            border: 1px solid #3a3228;
+            text-decoration: none;
+        }
+
+        .social-links a:hover {
+            background: #d4af37;
+            color: #0a0a0c;
+            transform: translateY(-3px);
+        }
+
+        footer {
+            margin-top: 2.5rem;
+            font-size: 0.75rem;
+            color: #7a6e5a;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+            .subtitle { font-size: 0.9rem; }
+            .message { font-size: 0.95rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="icon-wrapper">
+            <i class="fas fa-feather-alt"></i>
+        </div>
+        <h1>Lan Mask</h1>
+        <div class="subtitle">Écrivain & Romancier — Univers Noir & Or</div>
+        <div class="message">
+            Le site officiel est actuellement en cours de création. <br>
+            Une nouvelle expérience littéraire vous attend très bientôt.
+        </div>
+        <div class="construction-bar">
+            <div class="progress"></div>
+        </div>
+        <div class="info">
+            <i class="fas fa-hourglass-half"></i> En attendant, vous pouvez :
+            <ul style="margin-top: 0.8rem; margin-left: 1.5rem; color: #bcae96;">
+                <li>Suivre l’actualité sur les réseaux sociaux ci-dessous</li>
+                <li>Contacter l’auteur : <strong>contact@lanmask.fr</strong></li>
+                <li>Découvrir les précédents romans en librairie</li>
+            </ul>
+        </div>
+        <a href="mailto:contact@lanmask.fr" class="btn"><i class="far fa-envelope"></i> Écrire à Lan Mask</a>
+        
+        <div class="social-links">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Goodreads"><i class="fab fa-goodreads-g"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+
+        <footer>
+            <p><i class="fas fa-code"></i> Page en construction — Revenez bientôt, l’encre sèche mais l’inspiration reste.</p>
+        </footer>
+    </div>
+</body>
+</html>
